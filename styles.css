@@ -500,7 +500,7 @@ h1 {
 .pj-list button {
   position: relative;
   display: grid;
-  grid-template-columns: 26px minmax(0, 1fr) auto;
+  grid-template-columns: 26px minmax(0, 1fr);
   align-items: center;
   gap: 10px;
   width: 100%;
@@ -531,7 +531,6 @@ h1 {
 .pj-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .pj-name { font-weight: 500; font-size: 15px; /* same as the About names (WashU, UniUni…) */ line-height: 1.25; color: var(--muted); transition: color 160ms ease; }
 .pj-ptype { font-size: 13px; line-height: 1.3; color: color-mix(in srgb, var(--muted) 80%, transparent); }
-.pj-grp { font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 2px 5px; }
 
 .pj-list button:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
 .pj-list button:hover .pj-name { color: var(--ink); }
@@ -609,7 +608,6 @@ h1 {
   .pj-list button { display: flex; width: auto; padding: 10px 12px; border: 1px solid var(--line); white-space: nowrap; }
   .pj-list button::before { left: 10px; right: 10px; top: auto; bottom: 0; width: auto; height: 2px; transform: scaleX(0); }
   .pj-list button[aria-current="true"]::before { transform: scaleX(1); }
-  .pj-grp,
   .pj-ptype { display: none; }
   .pj-type { display: block; }
   .pj-info { padding: 18px 18px 16px; }

@@ -84,7 +84,7 @@ let current = -1;
 
 const rows = projects.map((p, i) => {
   const li = document.createElement("li");
-  li.innerHTML = `<button type="button"><span class="pj-num">${pad(i + 1)}</span><span class="pj-txt"><span class="pj-name"></span><span class="pj-ptype"></span></span><span class="pj-grp">${p.group}</span></button>`;
+  li.innerHTML = `<button type="button"><span class="pj-num">${pad(i + 1)}</span><span class="pj-txt"><span class="pj-name"></span><span class="pj-ptype"></span></span></button>`;
   li.querySelector(".pj-name").textContent = p.name;
   li.querySelector(".pj-ptype").textContent = p.type;
   li.firstChild.addEventListener("click", () => select(i));
