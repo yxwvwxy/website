@@ -544,7 +544,6 @@ h1 {
 /* right: text on top, media below */
 .pj-center { border: 1px solid var(--line); background: var(--panel); min-width: 0; }
 .pj-info { padding: 22px 28px 18px; border-bottom: 1px solid var(--line); }
-.pj-group { margin: 0; font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
 .pj-info h2 { margin: 10px 0 12px; font-family: var(--display); font-weight: 700; font-size: clamp(24px, 2.4vw, 34px); letter-spacing: -0.02em; line-height: 1.1; }
 .pj-type { display: none; margin: 0 0 10px; color: var(--muted); font-size: 16px; } /* shown in the list instead; phones show it here */
 .pj-summary { margin: 0 0 14px; font-size: 15px; line-height: 1.5; max-width: 70ch; }

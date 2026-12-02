@@ -113,7 +113,6 @@ list.addEventListener("keydown", (e) => {
 /* ---------- right panel ---------- */
 function render() {
   const p = projects[current];
-  document.getElementById("pj-group").textContent = `${p.group} project`;
   document.getElementById("pj-title").textContent = p.name;
   document.getElementById("pj-type").textContent = p.type;
   const summary = document.getElementById("pj-summary");
